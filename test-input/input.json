@@ -1,0 +1,15 @@
+{
+"testInput" :{
+    "Name":"Harshitha",
+    "Email":"harshi.krishnan8@gmail.com",
+    "Password":"123",
+    "Company":"Cognizant Technology Solutions",
+    "Website":"https://github/harshitha",
+    "Country":"United States",
+    "City":"Kenoha",
+    "Address1":"6532 Springdale Apartment",
+    "Address2":"Springdale Road",
+    "State":"Wisconsin",
+    "Zip":"53005"
+}
+}
