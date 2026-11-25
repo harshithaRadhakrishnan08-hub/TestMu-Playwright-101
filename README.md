@@ -46,23 +46,21 @@ Credentials are read from environment variables (.env file) and are not stored i
 
 | Variable | Description |
 |---|---|
-| `<USERNAME_VARIABLE>` |  TestMu AI username |
-| `<ACCESS_KEY_VARIABLE>` |  TestMu AI access key |
+| `user` |  TestMu AI username |
+| `accessKey` |  TestMu AI access key |
 
 ## Running the tests
 
 Run the whole suite:
 
 ```powershell
-npx playwright test/ npm run test 
+npx playwright test / npm run test 
 ```
 Open the HTML report after a run:
 
-```bash
+```powershell
 npx playwright show-report
 ```
-
-> Add or adjust commands here to match how your project runs tests on the grid (for example, a custom npm script).
 
 ## Projects
 - **Projects:** Chrome on Windows and Firefox on macOS, both run on the TestMu AI grid is configured under projects section in playwright.config.ts file
