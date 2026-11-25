@@ -42,7 +42,7 @@ npx playwright install
 
 ## Configuration
 
-Credentials are read from environment variables (.env file) and are not stored in the repository.
+Credentials are read from environment variables (.env file) and are not stored in the repository. The user and access key is used in lambdatest-setup.ts under "LT options".
 
 | Variable | Description |
 |---|---|
